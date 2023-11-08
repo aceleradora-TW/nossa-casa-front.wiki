@@ -59,7 +59,6 @@ Somente para itens que modificam código
 * Site precisa ser responsivo (não nos preocupamos com o Strapi)
 * Páginas do site funcionando em Safari, Chrome
 * Critérios de aceitação verificados
-* Stage atualizado e funcionando
 * Teste exploratório realizado para validação do comportamento geral de funcionalidades relacionadas
 * Item selecionado para apresentação no próximo showcase
 * (quando código) Branch mergeado com o main e disponível em stage
